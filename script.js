@@ -1662,10 +1662,135 @@ const OUT = [
   { cat: "Admin Center", fin: "Sim", h: 0.25, ana: "Guilherme" },
 ];
 
+const NOV = [
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Luiz" },
+  { cat: "Software", fin: "Sim", h: 0.5, ana: "Luiz" },
+  { cat: "Windows", fin: "Sim", h: 0.2, ana: "Luiz" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Equipamento", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Rede", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Acesso remoto", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Acesso remoto", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Acesso remoto", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Equipamento", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Active Directory", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Equipamento", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Equipamento", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Impressora", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Equipamento", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Equipamento", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Windows", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Luiz" },
+  { cat: "Software", fin: "Sim", h: 0.5, ana: "Luiz" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Luiz" },
+  { cat: "Windows", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Windows", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Onedrive", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Windows", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Equipamento", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Windows", fin: "Sim", h: 2, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Active Directory", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Admin Center", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Windows", fin: "Sim", h: 3, ana: "Guilherme" },
+  { cat: "Active Directory", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Admin Center", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Luiz" },
+  { cat: "Admin Center", fin: "Sim", h: 0.25, ana: "Luiz" },
+  { cat: "Equipamento", fin: "Sim", h: 2, ana: "Luiz" },
+  { cat: "Admin Center", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Equipamento", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Impressora", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Windows", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Windows", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Onedrive", fin: "Sim", h: 1.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Admin Center", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Windows", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Equipamento", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Onedrive", fin: "Sim", h: 0.25, ana: "Luiz" },
+  { cat: "Software", fin: "Sim", h: 0.1, ana: "Luiz" },
+  { cat: "Equipamento", fin: "Sim", h: 1, ana: "Luiz" },
+  { cat: "Equipamento", fin: "Sim", h: 0.35, ana: "Luiz" },
+  { cat: "Onedrive", fin: "Sim", h: 0.25, ana: "Luiz" },
+  { cat: "Equipamento", fin: "Sim", h: 2, ana: "Guilherme / Luiz" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Luiz" },
+  { cat: "Equipamento", fin: "Sim", h: 3, ana: "Guilherme" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 2, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Impressora", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Luiz" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Luiz" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Active Directory", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Admin Center", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Windows", fin: "Sim", h: 2, ana: "Guilherme" },
+  { cat: "Active Directory", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Admin Center", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Autodesk", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Equipamento", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Checklist", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+  { cat: "Windows", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Equipamento", fin: "Sim", h: 1, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.25, ana: "Guilherme" },
+  { cat: "Sharepoint", fin: "Sim", h: 0.5, ana: "Guilherme" },
+];
+
 // ════════════════════════════════════════════════════
 // DEPARTAMENTOS — chamados por departamento solicitante
 // Fonte: planilha "Dellut - Tarefas diárias", coluna DEPARTAMENTO
-// (abas Janeiro a Outubro de 2026). Para atualizar, ajuste as
+// (abas Janeiro a Novembro de 2026). Para atualizar, ajuste as
 // contagens do mês abaixo.
 // ════════════════════════════════════════════════════
 // "Geral" e "TI" são rotinas da própria equipe de TI (checklists,
@@ -1829,6 +1954,21 @@ const DEPTOS = {
     Terceiro: 1,
     TI: 1,
   },
+  nov: {
+    Localizadas: 21,
+    Geral: 21,
+    Topografia: 18,
+    Lineares: 17,
+    Liberações: 13,
+    RH: 10,
+    GIS: 6,
+    Planejamento: 5,
+    Coordenação: 5,
+    TI: 2,
+    Diretoria: 2,
+    Varredura: 1,
+    Gerencia: 1,
+  },
 };
 
 // ════════════════════════════════════════════════════
@@ -1872,8 +2012,10 @@ const jT = JAN.length,
   julT = JUL.length,
   agoT = AGO.length,
   setT = SET.length,
-  outT = OUT.length;
-const total = jT + fT + mT + aT + maT + juT + julT + agoT + setT + outT;
+  outT = OUT.length,
+  novT = NOV.length;
+const total =
+  jT + fT + mT + aT + maT + juT + julT + agoT + setT + outT + novT;
 
 const jFin = countFin(JAN, "Sim"),
   fFin = countFin(FEV, "Sim"),
@@ -1884,7 +2026,8 @@ const jFin = countFin(JAN, "Sim"),
   julFin = countFin(JUL, "Sim"),
   agoFin = countFin(AGO, "Sim"),
   setFin = countFin(SET, "Sim"),
-  outFin = countFin(OUT, "Sim");
+  outFin = countFin(OUT, "Sim"),
+  novFin = countFin(NOV, "Sim");
 
 const jNF = countFin(JAN, "Não"),
   fNF = countFin(FEV, "Não"),
@@ -1895,10 +2038,21 @@ const jNF = countFin(JAN, "Não"),
   julNF = countFin(JUL, "Não"),
   agoNF = countFin(AGO, "Não"),
   setNF = countFin(SET, "Não"),
-  outNF = countFin(OUT, "Não");
+  outNF = countFin(OUT, "Não"),
+  novNF = countFin(NOV, "Não");
 
 const totalFin =
-  jFin + fFin + mFin + aFin + maFin + juFin + julFin + agoFin + setFin + outFin;
+  jFin +
+  fFin +
+  mFin +
+  aFin +
+  maFin +
+  juFin +
+  julFin +
+  agoFin +
+  setFin +
+  outFin +
+  novFin;
 const taxa = Math.round((totalFin / total) * 100);
 
 const jH = sumH(JAN),
@@ -1910,7 +2064,8 @@ const jH = sumH(JAN),
   julH = sumH(JUL),
   agoH = sumH(AGO),
   setH = sumH(SET),
-  outH = sumH(OUT);
+  outH = sumH(OUT),
+  novH = sumH(NOV);
 const totalH = +(
   jH +
   fH +
@@ -1921,7 +2076,8 @@ const totalH = +(
   julH +
   agoH +
   setH +
-  outH
+  outH +
+  novH
 ).toFixed(1);
 
 const jCM = catMap(JAN),
@@ -1933,7 +2089,8 @@ const jCM = catMap(JAN),
   julCM = catMap(JUL),
   agoCM = catMap(AGO),
   setCM = catMap(SET),
-  outCM = catMap(OUT);
+  outCM = catMap(OUT),
+  novCM = catMap(NOV);
 const allCM = catMap([
   ...JAN,
   ...FEV,
@@ -1945,6 +2102,7 @@ const allCM = catMap([
   ...AGO,
   ...SET,
   ...OUT,
+  ...NOV,
 ]);
 
 const jAM = anaMap(JAN),
@@ -1956,7 +2114,8 @@ const jAM = anaMap(JAN),
   julAM = anaMap(JUL),
   agoAM = anaMap(AGO),
   setAM = anaMap(SET),
-  outAM = anaMap(OUT);
+  outAM = anaMap(OUT),
+  novAM = anaMap(NOV);
 const allAM = anaMap([
   ...JAN,
   ...FEV,
@@ -1968,6 +2127,7 @@ const allAM = anaMap([
   ...AGO,
   ...SET,
   ...OUT,
+  ...NOV,
 ]);
 
 const top10 = topN(allCM, 10);
@@ -1984,6 +2144,7 @@ const meses = [
   { n: "Agosto", v: agoT },
   { n: "Setembro", v: setT },
   { n: "Outubro", v: outT },
+  { n: "Novembro", v: novT },
 ];
 const topMes = [...meses].sort((a, b) => b.v - a.v)[0];
 
@@ -1999,6 +2160,7 @@ const DEP_MES_KEYS = [
   "ago",
   "set",
   "out",
+  "nov",
 ];
 const DEP_MES_NOMES = [
   "Janeiro",
@@ -2011,6 +2173,7 @@ const DEP_MES_NOMES = [
   "Agosto",
   "Setembro",
   "Outubro",
+  "Novembro",
 ];
 const DEP_PILL = {
   jan: "jan",
@@ -2023,6 +2186,7 @@ const DEP_PILL = {
   ago: "ago",
   set: "set",
   out: "out",
+  nov: "nov",
 };
 const fmtBR = (n) => n.toLocaleString("pt-BR");
 
@@ -2072,7 +2236,7 @@ document.getElementById("kDepSub").textContent =
   fmtBR(depRanking[0][1]) + " chamados (" + depPct(depRanking[0][1]) + ")";
 document.getElementById("depNote").textContent =
   fmtBR(depTotal) +
-  " chamados abertos pelos departamentos de janeiro a outubro. Não entram " +
+  " chamados abertos pelos departamentos de janeiro a novembro. Não entram " +
   fmtBR(depExcluidos) +
   " chamados de rotina da própria TI (Geral e TI).";
 
@@ -2160,6 +2324,14 @@ document.getElementById("depNote").textContent =
   ["out6", topKey(outCM)],
   ["out8", depLideres(depMes.out)],
   ["out7", "22 dias"],
+  ["nov1", novT],
+  ["nov2", novFin],
+  ["nov3", novNF],
+  ["nov4", novH + "h"],
+  ["nov5", topKey(novAM)],
+  ["nov6", topKey(novCM)],
+  ["nov8", depLideres(depMes.nov)],
+  ["nov7", "19 dias"],
 ].forEach(([id, val]) => {
   const el = document.getElementById(id);
   if (el) el.textContent = val;
@@ -2183,6 +2355,7 @@ const julC = "#e67e22"; // Nova Cor de Julho
 const agoC = "#e84393"; // Nova Cor de Agosto
 const setC = "#2ecc71"; // Nova Cor de Setembro
 const outC = "#0abde3"; // Nova Cor de Outubro
+const novC = "#1e3799"; // Nova Cor de Novembro
 
 // ─── VOLUME POR MÊS ──────────────────────────────
 new Chart(document.getElementById("cVolume"), {
@@ -2199,11 +2372,12 @@ new Chart(document.getElementById("cVolume"), {
       "Agosto",
       "Setembro",
       "Outubro",
+      "Novembro",
     ],
     datasets: [
       {
         label: "Chamados",
-        data: [jT, fT, mT, aT, maT, juT, julT, agoT, setT, outT],
+        data: [jT, fT, mT, aT, maT, juT, julT, agoT, setT, outT, novT],
         backgroundColor: [
           janC,
           fevC,
@@ -2215,6 +2389,7 @@ new Chart(document.getElementById("cVolume"), {
           agoC,
           setC,
           outC,
+          novC,
         ],
         borderRadius: 8,
         borderSkipped: false,
@@ -2247,11 +2422,12 @@ new Chart(document.getElementById("cHoras"), {
       "Agosto",
       "Setembro",
       "Outubro",
+      "Novembro",
     ],
     datasets: [
       {
         label: "Horas",
-        data: [jH, fH, mH, aH, maH, juH, julH, agoH, setH, outH],
+        data: [jH, fH, mH, aH, maH, juH, julH, agoH, setH, outH, novH],
         backgroundColor: [
           "rgba(245,200,66,.85)",
           "rgba(245,200,66,.65)",
@@ -2263,6 +2439,7 @@ new Chart(document.getElementById("cHoras"), {
           "rgba(232,67,147,.85)",
           "rgba(46,204,113,.85)",
           "rgba(10,189,227,.85)",
+          "rgba(30,55,153,.85)",
         ],
         borderRadius: 8,
         borderSkipped: false,
@@ -2321,7 +2498,19 @@ new Chart(document.getElementById("cCats"), {
 // ─── ANALISTAS — BARRAS CUSTOMIZADAS ─────────────
 const anaDiv = document.getElementById("anaDiv");
 const anaMax = Math.max(...Object.values(allAM));
-const anaColors = [janC, fevC, marC, abrC, maiC, junC, julC, agoC, setC, outC];
+const anaColors = [
+  janC,
+  fevC,
+  marC,
+  abrC,
+  maiC,
+  junC,
+  julC,
+  agoC,
+  setC,
+  outC,
+  novC,
+];
 let anaIdx = 0;
 
 Object.entries(allAM)
@@ -2355,6 +2544,7 @@ new Chart(document.getElementById("cStatus"), {
       "Agosto",
       "Setembro",
       "Outubro",
+      "Novembro",
     ],
     datasets: [
       {
@@ -2370,6 +2560,7 @@ new Chart(document.getElementById("cStatus"), {
           agoFin,
           setFin,
           outFin,
+          novFin,
         ],
         backgroundColor: marC,
         borderRadius: 6,
@@ -2377,7 +2568,19 @@ new Chart(document.getElementById("cStatus"), {
       },
       {
         label: "Não Finalizados",
-        data: [jNF, fNF, mNF, aNF, maNF, juNF, julNF, agoNF, setNF, outNF],
+        data: [
+          jNF,
+          fNF,
+          mNF,
+          aNF,
+          maNF,
+          juNF,
+          julNF,
+          agoNF,
+          setNF,
+          outNF,
+          novNF,
+        ],
         backgroundColor: "#f4714a",
         borderRadius: 6,
         borderSkipped: false,
@@ -2504,6 +2707,13 @@ new Chart(document.getElementById("cCompare"), {
         borderRadius: 5,
         borderSkipped: false,
       },
+      {
+        label: "Novembro",
+        data: top6keys.map((k) => novCM[k] || 0),
+        backgroundColor: novC,
+        borderRadius: 5,
+        borderSkipped: false,
+      },
     ],
   },
   options: {
@@ -2533,6 +2743,7 @@ new Chart(document.getElementById("cCompare"), {
       ...Object.keys(agoCM),
       ...Object.keys(setCM),
       ...Object.keys(outCM),
+      ...Object.keys(novCM),
     ]),
   ];
 
@@ -2549,6 +2760,7 @@ new Chart(document.getElementById("cCompare"), {
       ago: agoCM[cat] || 0,
       set: setCM[cat] || 0,
       out: outCM[cat] || 0,
+      nov: novCM[cat] || 0,
       tot:
         (jCM[cat] || 0) +
         (fCM[cat] || 0) +
@@ -2559,7 +2771,8 @@ new Chart(document.getElementById("cCompare"), {
         (julCM[cat] || 0) +
         (agoCM[cat] || 0) +
         (setCM[cat] || 0) +
-        (outCM[cat] || 0),
+        (outCM[cat] || 0) +
+        (novCM[cat] || 0),
     }))
     .sort((a, b) => b.tot - a.tot)
     .slice(0, 15);
@@ -2582,6 +2795,7 @@ new Chart(document.getElementById("cCompare"), {
         <th>Agosto</th>
         <th>Setembro</th>
         <th>Outubro</th>
+        <th>Novembro</th>
         <th>Total</th>
         <th>Distribuição</th>
       </tr>
@@ -2604,6 +2818,7 @@ new Chart(document.getElementById("cCompare"), {
           <td>${r.ago > 0 ? `<span class="pill ago">${r.ago}</span>` : "—"}</td>
           <td>${r.set > 0 ? `<span class="pill set">${r.set}</span>` : "—"}</td>
           <td>${r.out > 0 ? `<span class="pill out">${r.out}</span>` : "—"}</td>
+          <td>${r.nov > 0 ? `<span class="pill nov">${r.nov}</span>` : "—"}</td>
 
           <td style="font-weight:800;color:var(--text)">${r.tot}</td>
           <td>
